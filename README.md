@@ -1,8 +1,6 @@
 # 📊 Data Analytics & Power BI Dashboard Project
-
 ## Overview
-
-HealthCare Plus, an urban hospital, aims to address operational inefficiencies and improve patient care through a centralised dashboard powered by patient data. This dashboard will provide insights into patient flow, departmental performance, and demographic trends, supporting data-driven decision-making. 
+HealthCare Plus, an urban hospital, aims to address operational inefficiencies and improve patient care through a centralised dashboard powered by patient data. This dashboard will provide insights into patient flow, departmental performance, and demographic trends to support data-driven decision-making. 
  
 This project demonstrates an end-to-end **data analytics workflow**, from importing and preparing raw data to developing an interactive Power BI dashboard and presenting actionable insights.
 
